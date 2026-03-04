@@ -1,0 +1,24 @@
+# Environment and secrets (NEVER commit these)
+.env
+*.key
+*.pem
+secrets/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Output files that can be regenerated
+*.log
+output/
